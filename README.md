@@ -1,4 +1,6 @@
 <p align="center">
+
+> 项目分工与 AI 使用范围见 [CONTRIBUTIONS.md](CONTRIBUTIONS.md)。
   <img src="plugins/arcgis-pro-guardian/assets/guardian.svg" width="112" alt="ArcGIS Pro Guardian shield">
 </p>
 
